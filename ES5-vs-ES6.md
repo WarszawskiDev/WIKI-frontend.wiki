@@ -49,8 +49,34 @@ lub
 
 # definiowanie obiektów typu json
 ## es5
-`var a = 1
-var b = 2
-var c = 3
-var d = 4
-var obj1 = { a: a, b: b, c: c, d: d }`
+> * var a = 1
+> * var b = 2
+> * var c = 3
+> * var d = 4
+> * var obj1 = { a: a, b: b, c: c, d: d }
+
+## es5
+> * var a = 1
+> * var b = 2
+> * var c = 3
+> * var d = 4
+> * var obj1 = { a, b, c, d }
+
+# Promises
+## es5
+> nie znam
+
+## es6
+> * resolve and reject request promise
+> * jak request jest resolve, to wołamy then
+> * a jak reject, to wołamy catch
+
+# import/export modułów
+## es5
+> * module.exports = myModule;
+> * var myModule = require('./myModule');
+
+## es6
+> * export default myModule;
+> * import myModule from './myModule';
+
