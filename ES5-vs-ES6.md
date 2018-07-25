@@ -80,3 +80,11 @@ lub
 > * export default myModule;
 > * import myModule from './myModule';
 
+## wywoływanie funckji
+## es5
+> * -- var messages = ids.map(function (value, index, list) {
+> * ----  return 'ID of ' + index + ' element is ' + value + ' ' // explicit return
+> * --})
+
+## es6
+> * -- var messages = ids.map((value, index, list) => `ID of ${index} element is ${value} `)
