@@ -3,7 +3,7 @@
 > * w es5 każdy trzeba było robić tak: **height = height || 50;**
 
 ## Template Literals in ES6
-> * let string = ` cos tam ${zmienna} `
+> * let string = `cos tam ${zmienna}
 
 ## Multiline string
 > * `some
