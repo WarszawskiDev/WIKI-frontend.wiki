@@ -20,6 +20,37 @@
 > * ----return `hello ${name}`;
 > * --}
 
-> lub
+lub
 
 > * --const greetings = (name) =>  `hello ${name}`;
+
+# łączenie stringów
+## es5
+> * 'hello ' + name
+
+## es6
+> * `hello ${name}`
+
+# wyciąganie danych z obiektu/jsona do podobiektów
+> var obj1 = { a: 1, b: 2, c: 3, d: 4 }
+## es5
+> * var a = obj1.a
+> * var b = obj1.b
+> * var c = obj1.c
+> * var d = obj1.d
+
+## es6
+> * const {
+> * a,
+> * b,
+> * c,
+> * d
+> * } = obj1
+
+# definiowanie obiektów typu json
+## es5
+`var a = 1
+var b = 2
+var c = 3
+var d = 4
+var obj1 = { a: a, b: b, c: c, d: d }`
